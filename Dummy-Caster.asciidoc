@@ -20,48 +20,62 @@ Some things are changed like making it invulnerable, disabling its attacks, givi
 
 ## addAlias
 **(caster: unit, credit: unit)**
+
 This adds an Alias so that when (caster) is credited for something it should go to credit instead.
 This is mostly used internally by the DummySystem to credit attacking unit to a specific unit but if you want to add aliases yourself this is how you can do it.
 
 ## removeAlias
 **(caster: unit)**
+
 Remove it, no longer throwing credit at someone else.
 
 ## isUnitAlias
 **(caster: unit): boolean**
+
 Checks if the caster unit is a dummy and should credit another unit.
 
 ## getActualUnit
 **(caster: unit): unit**
+
 Usually used with isUnitAlias, returns the unit that should instead be credited instead of the dummy. If you use this without isUnitAlias first it might return null, so, dont do that.
 
 ## Legend
 Here is some shared definitions for the casting natives below:
+
 **AbilityID** is the ability type, as a string ('hpea') or akin.
+
 **orderString** is still needed due to instance api not having it just yet, might be deprecated in the future
+
 The **castingUnit** is the unit that should get Credit for damage/casting the ability, aka added as an Alias.
+
 **origin** this is where the caster should cast the ability from, it defaults to the position of castingUnit.
+
 **level** Set the level of the ability before casting, is 0 indexed so its level - 1.
+
 **extraSeconds** The amount of extra seconds the dummy should remain allocated to this cast, it defaults to three seconds. It tries to use the duration of the spell it casts, the extraSeconds is added ontop of that.
 
 ## castAtWidgetInstant
 **(abilityId: number, orderString: string, target: widget, castingUnit: unit, origin?: Point, level?: number, extraSeconds?: number): Caster**
+
 This will cast a simple single target ability at the target widget, like stormbolt, or heal.
 This will not retain the dummy for the duration, use channelAtWidget for that instead.
 Refer to Legend for more info.
 
 ## channelAtWidget
 **(abilityId: number, orderString: string, target: widget, castingUnit: unit, origin?: Point, level?: number, extraSeconds?: number): Caster**
+
 This will cast a simple channel target ability at the target widget, like mana drain or life drain, and retain it for the duration.
 Refer to Legend for more info.
 
 ## channelAtPoint
 **(abilityId: number, orderString: string, target: Point, castingUnit: unit, origin?: Point, level?: number, extraSeconds?: number): Caster**
+
 This will cast a ground target spell like flamestrike or blizzard or far sight.
 Refer to Legend for more info.
 
 
 ## castImmediately
 **(abilityId: number, orderString: string, castingUnit: unit, level?: number, extraSeconds?: number): Caster**
+
 This will cast an immediate no target ability like thunder clap or divine shield.
 This will not use a dummy, it will make the unit cast it itself, use castImmediatelyDummy to make a unit cast the ability instead.

@@ -20,7 +20,7 @@ toc::[]
 The timerdelay is an internal of the Entity class, but for this specific entity it was chosen to allow changing of its timer delay.
 For extremely unit dense map you would want to increase the timerdelay, as you would do a lot of logic, while maybe for a lower unit map you would want to decrease it to a more frequent step.
 
-##createUnitQueue
+## createUnitQueue
 **(target: unit, ...actions: UnitAction[]) : UnitQueue**
 
 Creates a queue for the target unit, you can also add initial actions directly instead of adding them later, they will be executed in the order that they are added.
@@ -32,11 +32,11 @@ Returns the UniqQueue that allows adding more actions later and other functional
 
 Adds another action to the end of the queue.
 
-##currentActionIndex: number
+## currentActionIndex: number
 
 The current action being executed, minus one due to 0 index.
 
-##getActionCount
+## getActionCount
 **(): number**
 
 The total count of actions in the queue.
@@ -45,12 +45,12 @@ The total count of actions in the queue.
 ## isFinished: boolean
 If the action is finished or not.
 
-##init
+## init
 **(target: unit): void**
 
 This is executes when this action starts in the queue.
 
-##update
+## update
 **(target: unit, timeStep: number): void**
 
 This is executed at a regular interval, defined in timeStep.
@@ -58,7 +58,7 @@ This is executed at a regular interval, defined in timeStep.
 # UnitActionWaypoint class
 While there are several actions, (check the lib for actual documentation) i want to use this as an example as i personally find it very useful for mocking up how units should move.
 
-##constructor
+## constructor
 **(toPoint: Point, order?: WaypointOrders, acceptableDistance?: number, maxTime?: number)**
 
 **toPoint** refers to where the unit should move / attack move to.

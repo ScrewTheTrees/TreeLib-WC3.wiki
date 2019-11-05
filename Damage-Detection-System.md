@@ -20,3 +20,48 @@ Exacly the same as registerBeforeDamageCalculation except its after the damage i
 Recursive DDS is where you have a damage callback that inflicts additional damage to the unit.
 Now, in general cases you dont want that... it might cause an infinite loop when using UnitDamageTarget or akin in the damage callback. But if you are an advanced user that know what you are doing, or really need it, you have the ability to turn the recursive DDS on again which will make it not lock up the damage events. But then you have to make sure it does not create an infinite loop yourself.
 Recursive DDS is also less memory/performance efficent.
+
+
+
+# The DamageHitContainer
+The DamageHitContainer allows for setting and getting the data of the event, it provides quite a bit of helper functionality and an integration into the DummyCaster system.
+
+
+## _rawAttackingUnit: unit
+This is the actual damage source, if its a dummy caster, it will be the dummy caster, if its a unit, it will be that unit.
+
+
+## attackingUnit: unit
+This is the general damage source, if its a unit, it will be that unit, if its a dummy caster, it will be the unit defined as "credit" if it is defined in the DummyCaster event.
+More information on this can be found in DummyCaster, but in simple terms, this is the unit that should be credited for the damage, event if there is a dummy caster.
+## attackingUnitType: number
+Simple helper to get the unitType
+
+
+## targetUnit: unit
+The unit that was damaged.
+## targetUnitType: number
+Simple helper to get the unitType
+
+
+## attackingPlayer: player (get)
+The owner of the attacking unit.
+
+## attackedPlayer: player (get)
+The owner of the target unit (should be changed to targetPlayer.
+
+## eventDamage: number (get; set)
+The amount of damage that should be dealt.
+
+## damageType: damagetype (get; set)
+The DAMAGE_TYPE_ of the attack.
+
+## attackType: attacktype (get; set)
+The ATTACK_TYPE_ of the attack.
+
+## weaponType: weapontype (get; set)
+The WEAPON_TYPE_ of the attack.
+
+
+## toString(): string
+Stringify some of the data, generally used for debugging purposes.

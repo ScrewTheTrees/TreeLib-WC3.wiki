@@ -12,13 +12,15 @@ Just like with most system in this library, you need to perform DamageDetectionS
 toc::[]
 
 # DamageDetectionSystem public API
-## registerBeforeDamageCalculation(callback: (hitObject: DamageHitContainer) => void)): HitCallback
+## registerBeforeDamageCalculation
+**(callback: (hitObject: DamageHitContainer) => void)): HitCallback**
 This register a callback function to be used before damage is calculated, that means you can change everything before it starts figuring out how much damage should be dealt like damage type or changing a units armor.
 Your callback function will recive a DamageHitContainer, which will provide the information about the attack, i highly reccommend you use it as its shared with all the hitCallbacks so everything gets syncronized as it stores the data.
 Will return a hitCallback that can be used to modify your DDSEvent.
 
 
-## registerAfterDamageCalculation(callback: (hitObject: DamageHitContainer) => void)): HitCallback
+## registerAfterDamageCalculation
+**(callback: (hitObject: DamageHitContainer) => void)): HitCallback**
 Exacly the same as registerBeforeDamageCalculation except its after the damage is calculated, that means that changing damage type or armor or whatever wont do a thing anymore, ofc eventDamage still works and you can still get all the information but setting most things wont change much anymore.
 
 

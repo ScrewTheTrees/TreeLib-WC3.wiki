@@ -79,3 +79,9 @@ Refer to Legend for more info.
 
 This will cast an immediate no target ability like thunder clap or divine shield.
 This will not use a dummy, it will make the unit cast it itself, use castImmediatelyDummy to make a unit cast the ability instead.
+
+
+## castImmediatelyDummy
+**(abilityId: number, orderString: string, castingUnit: unit, level?: number, extraSeconds?: number): Caster**
+
+Same as above but a dummy will throw it instead.

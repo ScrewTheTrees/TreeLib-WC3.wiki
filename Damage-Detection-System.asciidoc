@@ -14,6 +14,7 @@ toc::[]
 # DamageDetectionSystem public API
 ## registerBeforeDamageCalculation
 **(callback: (hitObject: DamageHitContainer) => void)): HitCallback**
+
 This register a callback function to be used before damage is calculated, that means you can change everything before it starts figuring out how much damage should be dealt like damage type or changing a units armor.
 Your callback function will recive a DamageHitContainer, which will provide the information about the attack, i highly reccommend you use it as its shared with all the hitCallbacks so everything gets syncronized as it stores the data.
 Will return a hitCallback that can be used to modify your DDSEvent.
@@ -21,6 +22,7 @@ Will return a hitCallback that can be used to modify your DDSEvent.
 
 ## registerAfterDamageCalculation
 **(callback: (hitObject: DamageHitContainer) => void)): HitCallback**
+
 Exacly the same as registerBeforeDamageCalculation except its after the damage is calculated, that means that changing damage type or armor or whatever wont do a thing anymore, ofc eventDamage still works and you can still get all the information but setting most things wont change much anymore.
 
 
@@ -40,6 +42,7 @@ This is the actual damage source, if its a dummy caster, it will be the dummy ca
 ## attackingUnit: unit
 This is the general damage source, if its a unit, it will be that unit, if its a dummy caster, it will be the unit defined as "credit" if it is defined in the DummyCaster event.
 More information on this can be found in DummyCaster, but in simple terms, this is the unit that should be credited for the damage, event if there is a dummy caster.
+
 ## attackingUnitType: number
 Simple helper to get the unitType
 
@@ -74,7 +77,9 @@ Stringify some of the data, generally used for debugging purposes.
 # HitCallback
 This is the DTO containing the data related to the callback, here you can add filters to it.
 
-## addFilter(filter: DDSFilter) / addFilters(filters: DDSFilter[])
+## addFilter / addFilters
+**(filter: DDSFilter) / (filters: DDSFilter[])**
+
 Adds DDSFilters to be evaluated before it executes the callback.
 These filters stack as AND (all need to pass) but most of them are multi units/players that stack as OR to offset this.
 

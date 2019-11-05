@@ -10,6 +10,7 @@ Currently it only supports singular units, but the idea of implementing it for a
 Keep in mind that the queue will end and deallocate if all actions run out, so you want to add them asap.
 
 Just like with most system in this library, you need to perform ActionQueue.getInstance() to get the actual api instance and starting the framework.
+
 # Table of contents
 toc::[]
 

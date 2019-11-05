@@ -1,6 +1,7 @@
 :toc: macro
 :toc-title:
 :toclevels: 99
+toc::[]
 
 # Opening
 The damage detection system is a wrapper of the new official blizzard DDS (Generic unit takes damage/damaging event). It allows to get/set the damage and its values before calculated, or after its calculated (where mostly only the damage matters).

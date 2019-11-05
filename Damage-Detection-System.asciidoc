@@ -45,6 +45,7 @@ Simple helper to get the unitType
 
 ## targetUnit: unit
 The unit that was damaged.
+
 ## targetUnitType: number
 Simple helper to get the unitType
 

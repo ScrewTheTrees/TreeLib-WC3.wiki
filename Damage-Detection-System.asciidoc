@@ -34,10 +34,8 @@ Recursive DDS is also less memory/performance efficent.
 # The DamageHitContainer
 The DamageHitContainer allows for setting and getting the data of the event, it provides quite a bit of helper functionality and an integration into the DummyCaster system.
 
-
 ## _rawAttackingUnit: unit
 This is the actual damage source, if its a dummy caster, it will be the dummy caster, if its a unit, it will be that unit.
-
 
 ## attackingUnit: unit
 This is the general damage source, if its a unit, it will be that unit, if its a dummy caster, it will be the unit defined as "credit" if it is defined in the DummyCaster event.
@@ -45,12 +43,10 @@ More information on this can be found in DummyCaster, but in simple terms, this 
 ## attackingUnitType: number
 Simple helper to get the unitType
 
-
 ## targetUnit: unit
 The unit that was damaged.
 ## targetUnitType: number
 Simple helper to get the unitType
-
 
 ## attackingPlayer: player (get)
 The owner of the attacking unit.
@@ -69,7 +65,6 @@ The ATTACK_TYPE_ of the attack.
 
 ## weaponType: weapontype (get; set)
 The WEAPON_TYPE_ of the attack.
-
 
 ## toString(): string
 Stringify some of the data, generally used for debugging purposes.

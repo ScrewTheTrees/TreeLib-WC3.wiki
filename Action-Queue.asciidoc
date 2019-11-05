@@ -16,7 +16,7 @@ toc::[]
 
 # ActionQueue public API
 
-##_timerDelay: number = 0.25
+## _timerDelay: number = 0.25
 The timerdelay is an internal of the Entity class, but for this specific entity it was chosen to allow changing of its timer delay.
 For extremely unit dense map you would want to increase the timerdelay, as you would do a lot of logic, while maybe for a lower unit map you would want to decrease it to a more frequent step.
 

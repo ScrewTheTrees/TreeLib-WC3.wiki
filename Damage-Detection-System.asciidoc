@@ -1,14 +1,14 @@
 :toc: macro
 :toc-title:
 :toclevels: 99
-toc::[]
 
 # Opening
 The damage detection system is a wrapper of the new official blizzard DDS (Generic unit takes damage/damaging event). It allows to get/set the damage and its values before calculated, or after its calculated (where mostly only the damage matters).
 It also comes with quick filters that you can quickly use to just narrow the scope, ofc you can still write your own detection logic in the callbacks, use a CustomFilter or simply implement the interface DDSFilter and write your own.
 
 Just like with most system in this library, you need to perform DamageDetectionSystem.getInstance() before it starts listening for damage events, since it does not need to run unless you register them.
-
+# Table of contents
+toc::[]
 
 # DamageDetectionSystem public API
 ## registerBeforeDamageCalculation(callback: (hitObject: DamageHitContainer) => void)): HitCallback

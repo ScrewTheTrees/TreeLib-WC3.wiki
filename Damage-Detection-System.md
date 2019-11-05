@@ -65,3 +65,20 @@ The WEAPON_TYPE_ of the attack.
 
 ## toString(): string
 Stringify some of the data, generally used for debugging purposes.
+
+
+# HitCallback
+This is the DTO containing the data related to the callback, here you can add filters to it.
+
+## addFilter(filter: DDSFilter) / addFilters(filters: DDSFilter[])
+Adds DDSFilters to be evaluated before it executes the callback.
+These filters stack as AND (all need to pass) but most of them are multi units/players that stack as OR to offset this.
+
+# DDSFilter interface
+The DDSFilter is an interface that all filters use, its pretty much just a function that recives a DamageHitContainer and returns true (if passed) or false.
+Every DDSFilter has different needs, just use a good autocomplete and strict mode to make sure you input the needed variables.
+The rule of thumb is that all filters that have multiple entries (units/unittypes/players) stack as OR, as in, if any of those are found it should return true.
+
+# DDSFilterCustom class
+If you just need a quick one time filter but do not want to make your own class that extends DDSFilter, you can use this class which in the constructor takes a function that recives a DamageHitContainer and should return the true/false boolean.
+I highly reccomend that you use the interface to keep your code cleaner, but its there if you want to use it.

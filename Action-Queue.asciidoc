@@ -61,6 +61,9 @@ While there are several actions, (check the lib for actual documentation) i want
 **(toPoint: Point, order?: WaypointOrders, acceptableDistance?: number, maxTime?: number)**
 
 **toPoint** refers to where the unit should move / attack move to.
+
 **order** refers to an enum containing valid orders for this Action, defaults to "smart".
+
 **acceptableDistance** The distance to the point to be thought as being "there" defaults to 32 which is a pathing cell.
+
 **maxTime** The maximum time before it times out, the default is 1200 secs or 20 minutes.

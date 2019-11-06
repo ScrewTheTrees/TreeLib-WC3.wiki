@@ -82,6 +82,6 @@ This will not use a dummy, it will make the unit cast it itself, use castImmedia
 
 
 ## castImmediatelyDummy
-**(abilityId: number, orderString: string, castingUnit: unit, level?: number, extraSeconds?: number): Caster**
+**(abilityId: number, orderString: string, castingUnit: unit, origin?: Point, level?: number, extraSeconds?: number): Caster**
 
-Same as above but a dummy will throw it instead.
+Same as above but a dummy will throw it instead and you can set the location

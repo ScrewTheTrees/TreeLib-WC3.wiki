@@ -14,7 +14,7 @@ toc::[]
 # Dummy Caster API
 Probably the most simplistic api, single line functions and optional configuration.
 
-## unitTypeBase: string = "hgyr"
+## unitTypeBase: number= FourCC("hgyr")
 This is the unit type that is used by the engine to generate dummys, while human gyrocopters are apt casters, i personally think adding your own dummy caster unit here is a better choice.
 Some things are changed like making it invulnerable, disabling its attacks, giving it extreme mana, removing its backswings, hide it and its shadow in general.
 

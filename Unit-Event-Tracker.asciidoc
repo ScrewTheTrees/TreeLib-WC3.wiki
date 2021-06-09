@@ -15,14 +15,17 @@ Uses singleton like most TreeLib services.
 
 ## registerAction
 **(type: UnitEventTypes, callback: (target: unit) => void): UnitEventContainer**
+
 Use this native to register your events to the service, it returns the container created so that you can remove it later at any time.
 
 ## removeAction
 **(container: UnitEventContainer): void**
+
 Deregisters this action from the service, causing it to no longer fire the function when events occurs.
 
 ## executeEvent
 **(type: UnitEventTypes, target: unit): void**
+
 This allows you to fire any event manually whenever you want to. Like firing a "Unit Created" event when a unit resurrects. This function is used internally by the engine to fire events so its exacly the same.
 
 

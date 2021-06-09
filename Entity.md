@@ -4,6 +4,6 @@ It's used by most step logic frameworks in treelib, and you can use it for anyth
 
 it forces you to implement a **step()** function, where the logic loop your entity need is executed.
 
-it provides a **_timerDelay**  that you can change to increase/decrease how often it executes (minimum 0.01) and only two decimals, defaults to 0.01.
+it provides a **timerDelay**  that you can change to increase/decrease how often it executes.
 
 In order to clean it up from execution you need to call **remove()**, on the entity. This will also free it from anywhere that isnt your code.

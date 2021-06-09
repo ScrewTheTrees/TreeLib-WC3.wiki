@@ -61,6 +61,9 @@ The owner of the target unit (should be changed to targetPlayer.
 ## eventDamage: number (get; set)
 The amount of damage that should be dealt.
 
+## isAttack: boolean (get)
+If this is a normal attack or not.
+
 ## damageType: damagetype (get; set)
 The DAMAGE_TYPE_ of the attack.
 

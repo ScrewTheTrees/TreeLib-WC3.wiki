@@ -14,7 +14,7 @@ toc::[]
 Uses singleton like most TreeLib services.
 
 ## registerAction
-** (type: UnitEventTypes, callback: (target: unit) => void): UnitEventContainer**
+**(type: UnitEventTypes, callback: (target: unit) => void): UnitEventContainer**
 Use this native to register your events to the service, it returns the container created so that you can remove it later at any time.
 
 ## removeAction

@@ -1,0 +1,28 @@
+:toc: macro
+:toc-title:
+:toclevels: 99
+
+# Opening Words
+This framework was made as a way to read/load custom files and sync them with other players automatically.
+
+# Table of contents
+toc::[]
+
+# SyncSaveLoad API
+Uses singleton like most TreeLib services.
+
+## writeFile
+**(filename: string, ...data: string[]): void**
+
+Saves the file using said file name, and any string data you want to write to it.
+This function by itself is safe to use inside a GetLocalPlayer() block.
+
+## isPlayerAllowedToRead
+**(reader: player): boolean**
+
+This service can only load 1 file per player at once, this means player 1 & player 2 can both load their save files at the same time. But player 1 cannot load 2 different save files at once.
+
+## read
+**(filename: string, reader: player, onFinish?: (promise: FilePromise) => void): FilePromise**
+
+This is used to read a file, for a specific player. When the file has finished loading & syncing to all players the onFinish callback will be called with the finished FilePromise.

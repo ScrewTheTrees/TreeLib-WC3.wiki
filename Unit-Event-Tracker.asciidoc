@@ -28,8 +28,8 @@ This allows you to fire any event manually whenever you want to. Like firing a "
 
 # UnitEventTypes
 _These can be read in UnitEventTypes.ts but i will post the list here for easy access._
-
-   CREATED_ANY,        //Unit is created in ANY way, (hired, trained, summoned, trigger, construct). Sends created unit
++
++    CREATED_ANY,        //Unit is created in ANY way, (hired, trained, summoned, trigger, construct). Sends created unit
     CREATED_TRIGGER,    //Unit is spawned using triggers. Sends created unit
     CREATED_DEAD,       //Unit is spawned as a corpse. Sends created body
 
